@@ -1,125 +1,148 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Segoe UI", sans-serif;
+/* universal selector resets */
+* { /* apply to all elements */
+  margin: 0; /* remove all default margins */
+  padding: 0; /* remove all default padding */
+  box-sizing: border-box; /* include border in width/height */
+  font-family: "Segoe UI", sans-serif; /* default font */
 }
 
+/* body styling */
 body {
-  background: linear-gradient(to bottom, #0b0f2b, #000);
-  color: white;
-  line-height: 1.6;
+  background: linear-gradient(to bottom, #0b0f2b, #000); /* gradient background */
+  color: white; /* text color */
+  line-height: 1.6; /* line spacing */
 }
 
+/* header styling */
 header {
-  text-align: center;
-  padding: 3rem 1rem;
+  text-align: center; /* center text */
+  padding: 3rem 1rem; /* spacing around header */
 }
 
+/* nav bar */
 nav {
-  display: flex;
-  justify-content: center;
-  gap: 2rem;
-  background: rgba(255, 255, 255, 0.05);
-  padding: 1rem;
-  position: sticky;
-  top: 0;
-  backdrop-filter: blur(10px);
+  display: flex; /* flex container */
+  justify-content: center; /* center items horizontally */
+  gap: 2rem; /* space between items */
+  background: rgba(255, 255, 255, 0.05); /* translucent background */
+  padding: 1rem; /* inner spacing */
+  position: sticky; /* stick to top */
+  top: 0; /* top offset */
+  backdrop-filter: blur(10px); /* blur behind nav */
 }
 
+/* nav links default */
 nav a {
-  color: #7fdfff;
-  text-decoration: none;
-  transition: 0.3s;
+  color: #7fdfff; /* link color */
+  text-decoration: none; /* remove underline */
+  transition: 0.3s; /* smooth change */
 }
 
+/* nav link hover */
 nav a:hover {
-  color: white;
+  color: white; /* hover color */
 }
 
+/* nav div styling */
 nav div {
-  color: #7fdfff;
-  font-weight: bold;
-  transition: 0.3s;
+  color: #7fdfff; /* text color */
+  font-weight: bold; /* bold text */
+  transition: 0.3s; /* smooth change */
 }
 
+/* section class */
 .section {
-  padding: 4rem 10%;
-  text-align: center;
+  padding: 4rem 10%; /* section padding */
+  text-align: center; /* center text */
 }
 
+/* dark section */
 .section.dark {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.05); /* dark background */
 }
 
+/* images and videos */
 img,
 video {
-  max-width: 100%;
-  margin-top: 1.5rem;
-  border-radius: 10px;
+  max-width: 100%; /* responsive scaling */
+  margin-top: 1.5rem; /* top margin */
+  border-radius: 10px; /* rounded corners */
 }
 
+/* canvas styling */
 canvas {
-  width: 100%;
-  height: 400px;
-  background: black;
-  border-radius: 10px;
-  margin-top: 2rem;
+  width: 100%; /* full width */
+  height: 400px; /* fixed height */
+  background: black; /* black background */
+  border-radius: 10px; /* rounded corners */
+  margin-top: 2rem; /* top margin */
 }
 
+/* footer styling */
 footer {
-  text-align: center;
-  padding: 2rem;
-  background: rgba(255, 255, 255, 0.05);
+  text-align: center; /* center text */
+  padding: 2rem; /* spacing */
+  background: rgba(255, 255, 255, 0.05); /* translucent bg */
 }
 
+/* button default */
 .btn {
-  margin-top: auto;
-  text-align: center;
-  padding: 0.7rem;
-  border-radius: 30px;
-  background: linear-gradient(45deg, #4a6bff, #8f94fb);
-  color: white;
-  text-decoration: none;
-  transition: 0.3s;
+  margin-top: auto; /* push to bottom inside flex */
+  text-align: center; /* center text */
+  padding: 0.7rem; /* padding */
+  border-radius: 30px; /* pill shape */
+  background: linear-gradient(45deg, #4a6bff, #8f94fb); /* gradient bg */
+  color: white; /* text color */
+  text-decoration: none; /* remove underline */
+  transition: 0.3s; /* smooth change */
 }
 
+/* button hover */
 .btn:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 20px rgba(143, 148, 251, 0.6);
+  transform: scale(1.05); /* slightly enlarge */
+  box-shadow: 0 0 20px rgba(143, 148, 251, 0.6); /* glow effect */
 }
 
+/* meta class spacing */
 .meta {
-  margin: 1.5rem 0;
+  margin: 1.5rem 0; /* vertical spacing */
 }
 
+/* button group container */
 .button-group {
-  margin-top: 2rem;
+  margin-top: 2rem; /* top spacing */
 }
 
+/* links in button group */
 .button-group a {
-  display: inline-block;
-  margin: 0.5rem;
-  padding: 0.6rem 1.2rem;
-  border-radius: 20px;
-  background: linear-gradient(45deg, #4a6bff, #8f94fb);
-  color: white;
-  text-decoration: none;
-  transition: 0.3s;
+  display: inline-block; /* inline block */
+  margin: 0.5rem; /* spacing around */
+  padding: 0.6rem 1.2rem; /* padding */
+  border-radius: 20px; /* rounded corners */
+  background: linear-gradient(45deg, #4a6bff, #8f94fb); /* gradient */
+  color: white; /* text color */
+  text-decoration: none; /* no underline */
+  transition: 0.3s; /* smooth change */
 }
 
+/* hover style for group links */
 .button-group a:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 15px rgba(143, 148, 251, 0.6);
-}
-.secondary {
-  background: linear-gradient(45deg, #8f94fb, #4a6bff);
-}
-.secondary:hover {
-  box-shadow: 0 0 15px rgba(74, 107, 255, 0.6);
+  transform: scale(1.05); /* enlarge */
+  box-shadow: 0 0 15px rgba(143, 148, 251, 0.6); /* glow */
 }
 
+/* secondary button background */
+.secondary {
+  background: linear-gradient(45deg, #8f94fb, #4a6bff); /* alternate gradient */
+}
+
+/* hover for secondary */
+.secondary:hover {
+  box-shadow: 0 0 15px rgba(74, 107, 255, 0.6); /* blue glow */
+}
+
+/* media container image */
 #media-container img {
-  border-radius: 15px;
-  box-shadow: 0 0 30px rgba(143, 148, 251, 0.4);
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 0 30px rgba(143, 148, 251, 0.4); /* shadow */
 }
