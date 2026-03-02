@@ -1,19 +1,28 @@
 <!doctype html>
+<!-- declares HTML5 document type -->
 <html lang="en">
   <head>
+    <!-- head: metadata and links -->
     <meta charset="UTF-8" />
+    <!-- character encoding is UTF-8 -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- viewport ensures responsive scaling on mobile devices -->
     <title>Celestial Navigation</title>
+    <!-- title shown on browser tab -->
     <link rel="stylesheet" href="css/style.css" />
+    <!-- link to external CSS file for styling -->
   </head>
   <body>
     <header>
+      <!-- site header containing main heading and subtitle -->
       <h1>Celestial Navigation</h1>
       <p>Finding Location & Time Using Only The Sky</p>
     </header>
     
     <nav>
-      <div><a href="landing.html">SRYY</a></div> 
+      <!-- navigation bar with internal section links -->
+      <div><a href="../main-web/index.html">SRYY</a></div> 
+      <!-- link back to SRYY main webpage -->
       <a href="#intro">Introduction</a>
       <a href="#stars">Stars</a>
       <a href="#sun">Sun</a>
@@ -21,6 +30,7 @@
       <a href="#media">Media</a>
     </nav>
 
+    <!-- Introduction section explains celestial navigation basics -->
     <section id="intro" class="section">
       <h2>What is Celestial Navigation?</h2>
       <p>
@@ -44,6 +54,7 @@
       </p>
 
       <video controls>
+        <!-- embedded video demonstrating starry night -->
         <source
           src="assets/video/mixkit-view-of-a-starry-night-48024-hd-ready.mp4"
           type="video/mp4"
@@ -52,6 +63,7 @@
       </video>
     </section>
 
+    <!-- Stars section: using stars for direction and latitude -->
     <section id="stars" class="section dark">
       <h2>Finding Direction with Stars</h2>
       <p>
@@ -98,6 +110,7 @@
       </p>
     </section>
 
+    <!-- Sun section: daytime navigation and timekeeping -->
     <section id="sun" class="section">
       <h2>Using The Sun</h2>
       <p>
@@ -115,6 +128,7 @@
       </p>
     </section>
 
+    <!-- Time section: natural time estimation using Sun and stars -->
     <section id="time" class="section dark">
       <h2>Determining Time Naturally</h2>
       <p>
@@ -135,6 +149,7 @@
         you deeply with the natural rhythms of the Earth and the sky above.
       </p>
       <audio controls loop>
+        <!-- background audio to enhance atmosphere -->
         <source
           src="assets/audio/vanzetpictures-night-sounds-457907.mp3"
           type="audio/mpeg"
@@ -143,6 +158,7 @@
       </audio>
     </section>
 
+    <!-- Media section: interactive star map canvas -->
     <section id="media" class="section">
       <h2>Visual Constellation Map</h2>
       <p>
@@ -154,11 +170,18 @@
       </p>
       <canvas id="starMap"></canvas>
     </section>
+    
+    <div class="btn">
+      <!-- navigation button styled as a link -->
+      <a href="../main-web/index.html" type="btn">Back to Main Page</a>
+    </div>
 
     <footer>
+      <!-- page footer with copyright -->
       <p>© 2026 Celestial Navigation Project</p>
     </footer>
 
     <script src="js/app.js"></script>
+    <!-- include JavaScript for page functionality -->
   </body>
 </html>

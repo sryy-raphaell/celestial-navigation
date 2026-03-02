@@ -73,3 +73,21 @@ footer {
   background: rgba(255, 255, 255, 0.05);
 }
 
+
+.btn {
+  margin-top: auto;
+  text-align: center;
+  padding: 0.7rem;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #4a6bff, #8f94fb);
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(143, 148, 251, 0.6);
+}
+
