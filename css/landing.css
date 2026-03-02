@@ -1,0 +1,8 @@
+body {
+  background-image: url("assets/images/polaris.jpg"); /* Replace with your GIF path */
+  background-size: cover; /* Optional: ensures the GIF covers the entire element */
+  background-repeat: no-repeat; /* Optional: prevents the GIF from tiling */
+  background-position: center; /* Optional: centers the GIF */
+  height: 100vh; /* Ensures the body takes the full viewport height */
+  margin: 0; /* Removes default body margin */
+}

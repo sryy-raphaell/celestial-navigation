@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Celestial Navigation</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Celestial Navigation</h1>
+      <p>Finding Location & Time Using Only The Sky</p>
+    </header>
+    
+    <nav>
+      <div><a href="landing.html">SRYY</a></div> 
+      <a href="#intro">Introduction</a>
+      <a href="#stars">Stars</a>
+      <a href="#sun">Sun</a>
+      <a href="#time">Time</a>
+      <a href="#media">Media</a>
+    </nav>
+
+    <section id="intro" class="section">
+      <h2>What is Celestial Navigation?</h2>
+      <p>
+        Celestial navigation is the ancient art of finding your way using only
+        the sky. Before GPS and compasses, sailors, explorers, and travelers
+        relied on the Sun, Moon, stars, and planets to cross oceans and deserts.
+        Imagine being in the vast open sea, with no landmarks in sight, only the
+        twinkling stars above to guide your journey.
+      </p>
+      <p>
+        Every night, navigators observed the heavens carefully, learning
+        constellations, tracking the Sun, and reading subtle shifts in the
+        Moon’s position. This knowledge allowed them to determine both direction
+        and latitude, sometimes even telling time at night using stars.
+      </p>
+      <p>
+        <em
+          >“The stars have guided humanity long before any modern instruments.”
+          – Ancient Navigator</em
+        >
+      </p>
+
+      <video controls>
+        <source
+          src="assets/video/mixkit-view-of-a-starry-night-48024-hd-ready.mp4"
+          type="video/mp4"
+        />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section id="stars" class="section dark">
+      <h2>Finding Direction with Stars</h2>
+      <p>
+        Polaris, also known as the North Star, remains almost stationary in the
+        sky, making it a steadfast guide for centuries. In the Northern
+        Hemisphere, locating Polaris is like finding a natural compass pointing
+        true north.
+      </p>
+      <img
+        src="assets/images/Polaris_alpha_ursae_minoris.jpg"
+        alt="Polaris Star"
+      />
+      <p>
+        <strong>Polaris (North Star)</strong> – Polaris helps determine the
+        direction of north because of its position close to the North Celestial
+        Pole.
+      </p>
+
+      <p>
+        The Southern Cross constellation is the counterpart guide in the
+        Southern Hemisphere. By extending the long axis of the cross, navigators
+        could pinpoint the south celestial pole, even in the darkest nights.
+      </p>
+      <img
+        src="assets/images/Southern_Cross_-New_Zealand-.jpg"
+        alt="Southern Cross Constellation"
+      />
+      <p>
+        <strong>Southern Cross</strong> –A constellation used in the southern
+        hemisphere to find the direction of South.
+      </p>
+
+      <p>
+        Stars also help determine latitude. The angle between Polaris and the
+        horizon equals your latitude in the Northern Hemisphere. In the Southern
+        Hemisphere, the angle between the Southern Cross and the horizon can be
+        used similarly.
+      </p>
+      <p>
+        Learning to read the stars is like unlocking a secret language of the
+        universe – every star and constellation becomes a landmark in the sky.
+        Imagine yourself as a captain on the ocean, letting these celestial
+        beacons guide your path.
+      </p>
+    </section>
+
+    <section id="sun" class="section">
+      <h2>Using The Sun</h2>
+      <p>
+        The Sun is your daytime guide. Rising in the east and setting in the
+        west, it tells you both direction and approximate time. At solar noon,
+        the Sun reaches its highest point and shadows are shortest.
+      </p>
+      <img src="assets/images/sun_shadow.jpg" alt="Sun Shadow Method" />
+      <p>
+        By placing a stick in the ground and observing the shadow’s direction
+        and length, you can estimate north-south orientation and even your
+        approximate latitude. Imagine a traveler in an open field, watching the
+        shadow crawl slowly as the day passes. Even without a watch, the Sun
+        becomes their natural clock.
+      </p>
+    </section>
+
+    <section id="time" class="section dark">
+      <h2>Determining Time Naturally</h2>
+      <p>
+        Humans have always used the Sun and stars to tell time. Dividing the sky
+        into 12 segments from sunrise to sunset allows you to estimate hours
+        during the day.
+      </p>
+      <p>
+        At sunrise, it’s around 6 AM. As the Sun climbs to the highest point,
+        it’s near 12 PM. When it dips toward the horizon, it’s approximately 6
+        PM. This method may be imprecise, but it’s remarkably effective for
+        travelers in nature.
+      </p>
+      <p>
+        At night, the stars take over as the clock. Observing the rotation of
+        constellations or noting the rising and setting of key stars can provide
+        a rough estimate of the time. Learning to tell time this way connects
+        you deeply with the natural rhythms of the Earth and the sky above.
+      </p>
+      <audio controls loop>
+        <source
+          src="assets/audio/vanzetpictures-night-sounds-457907.mp3"
+          type="audio/mpeg"
+        />
+        Your browser does not support audio.
+      </audio>
+    </section>
+
+    <section id="media" class="section">
+      <h2>Visual Constellation Map</h2>
+      <p>
+        Below is a visual star map. Use it to practice identifying Polaris in
+        the north, the Southern Cross in the south, and get a sense of how
+        constellations shift through the night. Imagine yourself on a ship in
+        the open ocean: every star is a beacon, every constellation a landmark
+        guiding you safely toward your destination.
+      </p>
+      <canvas id="starMap"></canvas>
+    </section>
+
+    <footer>
+      <p>© 2026 Celestial Navigation Project</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
